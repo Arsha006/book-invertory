@@ -1,0 +1,121 @@
+:root {
+  --primary-bg: #f8f9fa;
+  --text-color: #212529;
+  --border-color: #dee2e6;
+  --hover-bg: #e9ecef;
+}
+
+/* Light mode (default) */
+body {
+  background: var(--primary-bg);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.container { 
+  max-width: 1100px;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.05);
+  background: #fff;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* Dark mode */
+body.dark-mode {
+  --primary-bg: #1e1e2f;
+  --text-color: #e6e6e6;
+  --border-color: #444;
+  --hover-bg: #2a2a3a;
+}
+
+body.dark-mode .container {
+  background: #252536;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+body.dark-mode .table {
+  color: var(--text-color);
+  border-color: var(--border-color);
+}
+
+body.dark-mode .table-striped > tbody > tr:nth-of-type(odd) {
+  background-color: rgba(255,255,255,0.02);
+}
+
+body.dark-mode .form-control {
+  background: #2b2b3a;
+  color: var(--text-color);
+  border-color: var(--border-color);
+}
+
+body.dark-mode .btn-outline-secondary {
+  color: var(--text-color);
+  border-color: var(--border-color);
+}
+
+body.dark-mode .modal-content {
+  background: #252536;
+  border-color: var(--border-color);
+}
+
+/* Enhanced Table */
+.table {
+  margin-bottom: 0;
+  vertical-align: middle;
+}
+
+.table th {
+  border-top: none;
+  background: rgba(0,0,0,0.02);
+  padding: 1rem;
+}
+
+/* Form Controls */
+.form-control:focus {
+  box-shadow: 0 0 0 0.2rem rgba(13,110,253,0.15);
+}
+
+/* Toast Notifications */
+.toast-notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1080;
+  min-width: 250px;
+  border: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from { transform: translateX(100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+/* Stats Badges */
+.stats-badge {
+  font-size: 0.9rem;
+  padding: 0.5rem 1rem;
+  border-radius: 50px;
+}
+
+/* Action Buttons */
+.btn-icon {
+  padding: 0.25rem 0.5rem;
+  margin: 0 0.25rem;
+}
+
+/* Search Controls */
+.search-controls {
+  background: rgba(0,0,0,0.02);
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+/* Modal Improvements */
+.modal-backdrop {
+  backdrop-filter: blur(2px);
+}
